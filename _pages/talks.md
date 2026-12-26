@@ -6,8 +6,18 @@ author_profile: true
 
 ## 2026
 
+- **Seminar talk**, Talk at the "Applied Mathematics Seminsars of CERMICS", Marne-la-Vall´ee, November 2026
+  *"Diﬀerential geometry for the calculation of electronic excited states".*
+
+- **Conference talk**, Talk at the "MOdelling, ANalysis and SImulation of Molecular Systems (MOANSI) Interna-
+tional Workshop", Paris, November 2026.
+  *"A geometrical framework for linear response DMRG".*
+
 - **Invited talk**, Invited talk at the "Journée de Lancement de UMR 9032, CERMICS", ENPC, November 2026.  
   *"Differential geometry for the calculation of electronic excited states".*
+
+- **Conference talk**, Talk at the "International Conference of Molecular Electronic Structure (MES2026)", September 2026.
+  *"CASSCF state-specific calculations with the tools of diﬀerential geometry".*
 
 - **Invited talk**, ERC-EMC2 Annual Meeting and Workshop, Roscoff (France), July 2026.  
   *"Differential geometry for excited states: a unified framework".*
