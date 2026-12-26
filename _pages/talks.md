@@ -6,7 +6,7 @@ author_profile: true
 
 ## 2026
 
-- **Seminar talk**, Talk at the "Applied Mathematics Seminsars of CERMICS", Marne-la-Vall´ee, November 2026
+- **Seminar talk**, Talk at the "Applied Mathematics Seminsars of CERMICS", Marne-la-Vallée, November 2026
   *"Diﬀerential geometry for the calculation of electronic excited states".*
 
 - **Conference talk**, Talk at the "MOdelling, ANalysis and SImulation of Molecular Systems (MOANSI) Interna-
